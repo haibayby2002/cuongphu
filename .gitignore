@@ -1,0 +1,23 @@
+# Python scripts
+*.py
+__pycache__/
+
+# Company info (raw source and generated JSON)
+/raw-info.txt
+/info.json
+
+# Images: only .webp is committed
+*.[pP][nN][gG]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.gif
+*.bmp
+*.tif
+*.tiff
+*.avif
+*.heic
+*.svg
+*.ico
+
+# Exception: the logo used by index.html
+!/assets/images/logo.png

@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Xây Dựng Cường Phú | Thi công nhà ở và công trình tại TP.HCM</title>
+<meta name="description" content="Công ty Xây Dựng Cường Phú nhận xây nhà trọn gói, thi công phần thô, thiết kế, hoàn thiện và cải tạo công trình tại TP.HCM và các tỉnh miền Nam. Hotline 087 994 6868.">
+<meta property="og:title" content="Xây Dựng Cường Phú">
+<meta property="og:description" content="Đồng hành cùng chủ đầu tư và các gia chủ và chủ đầu tư từ tư vấn, thiết kế đến thi công tại TP.HCM và các tỉnh miền Nam.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="assets/images/logo.png">
+
+<!-- Analytics placeholders -->
+<!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script> -->
+<!-- GTM: replace GTM-XXXXXXX -->
+<!-- Meta Pixel: replace XXXXXXXXXXXXXXXXXX -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<header id="nav">
+  <div class="wrap">
+    <a href="#hero" class="logo" aria-label="Cường Phú, về đầu trang">
+      <img src="assets/images/logo.png" alt="" width="56" height="60">
+      <span><span class="logo-name">Cường Phú</span><span class="logo-sub">Công ty xây dựng</span></span>
+    </a>
+
+    <nav class="nav-links" aria-label="Điều hướng chính">
+      <a href="#hero">Trang chủ</a>
+      <a href="#projects">Công trình</a>
+      <a href="#pricing">Báo giá</a>
+      <a href="#services">Dịch vụ</a>
+      <a href="#contact">Liên hệ</a>
+    </nav>
+
+    <a href="https://zalo.me/0879946868" target="_blank" rel="noopener" class="btn btn-blue nav-cta" data-zalo data-cta="nav-zalo">Tư vấn qua Zalo</a>
+    <button class="nav-toggle" id="navBtn" aria-label="Mở menu" aria-expanded="false" aria-controls="mobNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<nav class="mob-nav" id="mobNav" aria-label="Menu di động">
+  <a href="#hero">Trang chủ</a>
+  <a href="#projects">Công trình</a>
+  <a href="#pricing">Báo giá</a>
+  <a href="#services">Dịch vụ</a>
+  <a href="#contact">Liên hệ</a>
+  <a href="https://zalo.me/0879946868" target="_blank" rel="noopener" class="btn btn-blue" data-zalo data-cta="mob-nav-zalo">Tư vấn qua Zalo</a>
+</nav>
+
+<main>
+<!-- HERO: thêm/bớt hình bằng cách thêm/bớt .slide -->
+<section id="hero" aria-label="Hình ảnh nổi bật">
+  <div class="slide on"><img src="assets/images/hoat-dong/thi-cong-trai-heo-6.webp" alt="Xây nhà hai tầng" width="1280" height="774" fetchpriority="high"></div>
+  <div class="slide"><img src="assets/images/hoat-dong/cong-trinh-thuy-loi.webp" alt="Thi công cột và dầm bê tông tại công trường" width="1592" height="1194"></div>
+  <div class="slide"><img src="assets/images/hoat-dong/xay-truong-2.webp" alt="Công trình trường học bốn tầng" width="1280" height="960"></div>
+  <div class="slide"><img src="assets/images/hoat-dong/xay-san-tennis.webp" alt="Đội thợ làm việc trên sàn tầng tại công trường" width="2214" height="1661"></div>
+  <div class="hero-shade"></div>
+
+  <div class="hero-wrap">
+    <div class="wrap">
+      <div class="hero-content">
+        <h1>Kiến tạo không gian sống, xây dựng giá trị bền vững</h1>
+        <p>Cường Phú đồng hành cùng gia chủ và chủ đầu tư từ tư vấn, thiết kế đến thi công, với giải pháp phù hợp nhu cầu và ngân sách.</p>
+        <div class="btn-row">
+          <a href="#pricing" class="btn btn-blue" data-cta="hero-primary">Nhận báo giá</a>
+          <a href="#projects" class="btn btn-clear" data-cta="hero-projects">Xem công trình</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-ctl">
+    <div class="wrap">
+      <button id="hPrev" aria-label="Hình trước"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <span id="hDots"></span>
+      <button id="hNext" aria-label="Hình sau"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      <button id="hPause" aria-label="Tạm dừng chuyển hình"><svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h3v14H7zM14 5h3v14h-3z"/></svg><svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- STATS: đang ẩn. Điền số liệu thật rồi xoá thuộc tính "hidden". -->
+<section id="stats" aria-label="Số liệu công ty" hidden>
+  <div class="wrap">
+    <div><span class="stat-n">[XX]+</span><span class="stat-l">Năm kinh nghiệm</span></div>
+    <div><span class="stat-n">[XXX]+</span><span class="stat-l">Công trình hoàn thành</span></div>
+    <div><span class="stat-n">[XX]+</span><span class="stat-l">Kỹ sư và kỹ thuật viên</span></div>
+    <div><span class="stat-n">[XX]%</span><span class="stat-l">Khách hàng hài lòng</span></div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="sect">
+  <div class="wrap">
+    <div class="sec-head fi">
+      <h2>Công trình tiêu biểu</h2>
+      <p>Cường Phú phụ trách từ nhà ở, biệt thự, công trình công cộng đến các dự án nông nghiệp, công nghiệp và hạ tầng.</p>
+    </div>
+    <div class="proj-filters" role="group" aria-label="Lọc công trình">
+      <button class="pf on" data-f="all" aria-pressed="true">Tất cả</button>
+      <button class="pf" data-f="cong-nghiep" aria-pressed="false">Công nghiệp</button>
+      <button class="pf" data-f="ha-tang" aria-pressed="false">Hạ tầng</button>
+      <button class="pf" data-f="cong-cong" aria-pressed="false">Công trình công cộng</button>
+      <button class="pf" data-f="nha-o" aria-pressed="false">Nhà ở</button>
+    </div>
+    <div class="proj-grid fi">
+      <article class="proj-card" data-c="cong-nghiep">
+        <div class="proj-media"><img src="assets/images/hoat-dong/thi-cong-trai-heo-6.webp" alt="Công trường dự án trại heo, đội thợ làm việc trên giàn giáo" width="1066" height="799" loading="lazy"></div>
+        <h3>Dự án trại heo Tập đoàn CP</h3>
+        <p>Chủ đầu tư: Công ty TNHH Chăn Nuôi Lâm Thịnh Phát. Cường Phú là đơn vị thi công.</p>
+      </article>
+      <article class="proj-card" data-c="ha-tang">
+        <div class="proj-media"><img src="assets/images/hoat-dong/cong-trinh-thuy-loi.webp" alt="Máy xúc và xe ben thi công kè đá ven biển" width="1541" height="979" loading="lazy"></div>
+        <h3>Công trình thuỷ lợi</h3>
+        <p>Đắp đá, san lấp mặt bằng ven biển bằng máy xúc và xe ben.</p>
+      </article>
+      <article class="proj-card" data-c="nha-o">
+        <div class="proj-media"><img src="assets/images/hoat-dong/cong-trinh-biet-thu.webp" alt="Biệt thự tân cổ điển màu trắng có cổng sắt uốn" width="960" height="768" loading="lazy"></div>
+        <h3>Biệt thự tân cổ điển</h3>
+        <p>Mặt tiền trắng nhiều phào chỉ, hàng cột cao và cổng sắt uốn hoa văn.</p>
+      </article>
+      <article class="proj-card" data-c="cong-cong">
+        <div class="proj-media"><img src="assets/images/hoat-dong/xay-truong-2.webp" alt="Mặt tiền công trình trường học bốn tầng" width="1280" height="960" loading="lazy"></div>
+        <h3>Công trình trường học</h3>
+        <p>Khối nhà bốn tầng, mặt tiền sơn xanh trắng.</p>
+      </article>
+      <article class="proj-card" data-c="cong-cong">
+        <div class="proj-media"><img src="assets/images/hoat-dong/xay-giao-xu-2.webp" alt="Nhà thờ giáo xứ đang thi công với cần bơm bê tông" width="977" height="642" loading="lazy"></div>
+        <h3>Công trình giáo xứ</h3>
+        <p>Thi công khu vực nhà thờ bằng giàn giáo và cần bơm bê tông.</p>
+      </article>
+      <article class="proj-card" data-c="nha-o">
+        <div class="proj-media"><img src="assets/images/hoat-dong/xay-nha.webp" alt="Mẫu nhà ở hai tầng mái dốc" width="1280" height="774" loading="lazy"></div>
+        <h3>Mẫu nhà ở hai tầng</h3>
+        <p>Mái dốc, ban công rộng và nhiều kính mở ra sân trước.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING: mỗi gói là một .pr-view gồm các trang báo giá trong assets/images/bao-gia. Thêm/bớt trang bằng cách thêm/bớt <img>. -->
+<section id="pricing" class="sect bg-pale">
+  <div class="wrap">
+    <div class="sec-head fi">
+      <h2>Báo giá xây dựng</h2>
+      <p>Phía dưới là bảng giá tham khảo cho các dịch vụ xây dựng của chúng tôi. Liên hệ để nhận giá chi tiết và ưu đãi.</p>
+    </div>
+    <div class="pr">
+<div class="pr-tabs pr-main" role="tablist" aria-label="Loại báo giá">
+<!-- TẠM ẨN tab Thiết kế: muốn hiện lại thì bỏ dấu chú thích ở nút này và ở khối id="gia-1" bên dưới
+<button type="button" role="tab" id="gia-1-tab" aria-controls="gia-1" aria-selected="true">Thiết kế</button>
+-->
+<button type="button" role="tab" id="gia-2-tab" aria-controls="gia-2" aria-selected="true">Phần thô</button>
+<button type="button" role="tab" id="gia-3-tab" aria-controls="gia-3" aria-selected="false">Hoàn thiện</button>
+</div>
+<!-- TẠM ẨN nội dung tab Thiết kế
+<div class="pr-panel" role="tabpanel" id="gia-1" aria-labelledby="gia-1-tab">
+<div class="pr-tabs pr-sub" role="tablist" aria-label="Báo giá thiết kế">
+<button type="button" role="tab" id="gia-1-1-tab" aria-controls="gia-1-1" aria-selected="true">Nhà phố</button>
+<button type="button" role="tab" id="gia-1-2-tab" aria-controls="gia-1-2" aria-selected="false">Biệt thự</button>
+</div>
+<div class="pr-panel" role="tabpanel" id="gia-1-1" aria-labelledby="gia-1-1-tab">
+<div class="pr-empty">
+<p>Báo giá thiết kế nhà phố được lập theo diện tích và yêu cầu của từng công trình. Nhắn Cường Phú để nhận báo giá.</p>
+<a href="https://zalo.me/0879946868" target="_blank" rel="noopener" class="btn btn-blue" data-zalo data-cta="quote-design-nhapho">Nhận báo giá thiết kế qua Zalo</a>
+</div>
+</div>
+<div class="pr-panel" role="tabpanel" id="gia-1-2" aria-labelledby="gia-1-2-tab">
+<div class="pr-empty">
+<p>Báo giá thiết kế biệt thự được lập theo diện tích và yêu cầu của từng công trình. Nhắn Cường Phú để nhận báo giá.</p>
+<a href="https://zalo.me/0879946868" target="_blank" rel="noopener" class="btn btn-blue" data-zalo data-cta="quote-design-bietthu">Nhận báo giá thiết kế qua Zalo</a>
+</div>
+</div>
+</div>
+-->
+<div class="pr-panel" role="tabpanel" id="gia-2" aria-labelledby="gia-2-tab">
+<div class="pr-tabs pr-sub" role="tablist" aria-label="Báo giá phần thô">
+<button type="button" role="tab" id="gia-2-1-tab" aria-controls="gia-2-1" aria-selected="true">Tiêu chuẩn<span>4.250.000 đ/m²</span></button>
+<button type="button" role="tab" id="gia-2-2-tab" aria-controls="gia-2-2" aria-selected="false">Nâng cao<span>4.500.000 đ/m²</span></button>
+</div>
+<div class="pr-panel" role="tabpanel" id="gia-2-1" aria-labelledby="gia-2-1-tab">
+<div class="pr-view" role="group" aria-label="Báo giá phần thô gói Tiêu chuẩn">
+<p class="pr-count" aria-live="polite" hidden>Trang 1 / 7</p>
+<button type="button" class="pr-prev" aria-label="Trang trước" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<div class="pr-pages">
+<img src="assets/images/bao-gia/BaoGiaPTtieuchuan-01.webp" alt="Báo giá phần thô gói Tiêu chuẩn, trang 1/7" width="1280" height="2276" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaPTtieuchuan-02.webp" alt="Báo giá phần thô gói Tiêu chuẩn, trang 2/7" width="1280" height="2073" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaPTtieuchuan-03.webp" alt="Báo giá phần thô gói Tiêu chuẩn, trang 3/7" width="1280" height="2276" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaPTtieuchuan-04.webp" alt="Báo giá phần thô gói Tiêu chuẩn, trang 4/7" width="1280" height="2276" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaPTtieuchuan-05.webp" alt="Báo giá phần thô gói Tiêu chuẩn, trang 5/7" width="1280" height="2276" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaPTtieuchuan-06.webp" alt="Báo giá phần thô gói Tiêu chuẩn, trang 6/7" width="1280" height="1506" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaPTtieuchuan-07.webp" alt="Báo giá phần thô gói Tiêu chuẩn, trang 7/7" width="1280" height="2249" loading="lazy">
+</div>
+<button type="button" class="pr-next" aria-label="Trang sau" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+</div>
+<div class="pr-panel" role="tabpanel" id="gia-2-2" aria-labelledby="gia-2-2-tab">
+<div class="pr-view" role="group" aria-label="Báo giá phần thô gói Nâng cao">
+<p class="pr-count" aria-live="polite" hidden>Trang 1 / 8</p>
+<button type="button" class="pr-prev" aria-label="Trang trước" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<div class="pr-pages">
+<img src="assets/images/bao-gia/BaoGiaPTnangcao-01.webp" alt="Báo giá phần thô gói Nâng cao, trang 1/8" width="1280" height="2276" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaPTnangcao-02.webp" alt="Báo giá phần thô gói Nâng cao, trang 2/8" width="1280" height="2276" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaPTnangcao-03.webp" alt="Báo giá phần thô gói Nâng cao, trang 3/8" width="1280" height="1369" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaPTnangcao-04.webp" alt="Báo giá phần thô gói Nâng cao, trang 4/8" width="1280" height="2276" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaPTnangcao-05.webp" alt="Báo giá phần thô gói Nâng cao, trang 5/8" width="1280" height="2276" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaPTnangcao-06.webp" alt="Báo giá phần thô gói Nâng cao, trang 6/8" width="1280" height="2276" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaPTnangcao-07.webp" alt="Báo giá phần thô gói Nâng cao, trang 7/8" width="1280" height="1506" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaPTnangcao-08.webp" alt="Báo giá phần thô gói Nâng cao, trang 8/8" width="1280" height="2249" loading="lazy">
+</div>
+<button type="button" class="pr-next" aria-label="Trang sau" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+</div>
+</div>
+<div class="pr-panel" role="tabpanel" id="gia-3" aria-labelledby="gia-3-tab">
+<div class="pr-tabs pr-sub" role="tablist" aria-label="Báo giá hoàn thiện">
+<button type="button" role="tab" id="gia-3-1-tab" aria-controls="gia-3-1" aria-selected="true">HT Tiết kiệm<span>2.550.000 đ/m²</span></button>
+<button type="button" role="tab" id="gia-3-2-tab" aria-controls="gia-3-2" aria-selected="false">HT Tiêu chuẩn<span>2.950.000 đ/m²</span></button>
+<button type="button" role="tab" id="gia-3-3-tab" aria-controls="gia-3-3" aria-selected="false">HT Nâng cao<span>3.450.000 đ/m²</span></button>
+<button type="button" role="tab" id="gia-3-4-tab" aria-controls="gia-3-4" aria-selected="false">HT Linh hoạt<span>1.800.000 đ/m²</span></button>
+</div>
+<div class="pr-panel" role="tabpanel" id="gia-3-1" aria-labelledby="gia-3-1-tab">
+<div class="pr-view" role="group" aria-label="Báo giá hoàn thiện gói Tiết kiệm">
+<p class="pr-count" aria-live="polite" hidden>Trang 1 / 7</p>
+<button type="button" class="pr-prev" aria-label="Trang trước" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<div class="pr-pages">
+<img src="assets/images/bao-gia/BaoGiaHTTietkiem-01.webp" alt="Báo giá hoàn thiện gói Tiết kiệm, trang 1/7" width="2000" height="2528" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaHTTietkiem-02.webp" alt="Báo giá hoàn thiện gói Tiết kiệm, trang 2/7" width="2000" height="2528" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaHTTietkiem-03.webp" alt="Báo giá hoàn thiện gói Tiết kiệm, trang 3/7" width="2000" height="2440" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaHTTietkiem-04.webp" alt="Báo giá hoàn thiện gói Tiết kiệm, trang 4/7" width="2000" height="2770" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaHTTietkiem-05.webp" alt="Báo giá hoàn thiện gói Tiết kiệm, trang 5/7" width="2000" height="2346" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaHTTietkiem-06.webp" alt="Báo giá hoàn thiện gói Tiết kiệm, trang 6/7" width="2000" height="2746" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaHTTietkiem-07.webp" alt="Báo giá hoàn thiện gói Tiết kiệm, trang 7/7" width="2000" height="2578" loading="lazy">
+</div>
+<button type="button" class="pr-next" aria-label="Trang sau" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+</div>
+<div class="pr-panel" role="tabpanel" id="gia-3-2" aria-labelledby="gia-3-2-tab">
+<div class="pr-view" role="group" aria-label="Báo giá hoàn thiện gói Tiêu chuẩn">
+<p class="pr-count" aria-live="polite" hidden>Trang 1 / 7</p>
+<button type="button" class="pr-prev" aria-label="Trang trước" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<div class="pr-pages">
+<img src="assets/images/bao-gia/BaoGiaHTTieuChuan-01.webp" alt="Báo giá hoàn thiện gói Tiêu chuẩn, trang 1/7" width="2000" height="2756" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaHTTieuChuan-02.webp" alt="Báo giá hoàn thiện gói Tiêu chuẩn, trang 2/7" width="2000" height="2555" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaHTTieuChuan-03.webp" alt="Báo giá hoàn thiện gói Tiêu chuẩn, trang 3/7" width="2000" height="2676" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaHTTieuChuan-04.webp" alt="Báo giá hoàn thiện gói Tiêu chuẩn, trang 4/7" width="2000" height="2770" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaHTTieuChuan-05.webp" alt="Báo giá hoàn thiện gói Tiêu chuẩn, trang 5/7" width="2000" height="2829" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaHTTieuChuan-06.webp" alt="Báo giá hoàn thiện gói Tiêu chuẩn, trang 6/7" width="2000" height="2750" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaHTTieuChuan-07.webp" alt="Báo giá hoàn thiện gói Tiêu chuẩn, trang 7/7" width="2000" height="2578" loading="lazy">
+</div>
+<button type="button" class="pr-next" aria-label="Trang sau" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+</div>
+<div class="pr-panel" role="tabpanel" id="gia-3-3" aria-labelledby="gia-3-3-tab">
+<div class="pr-view" role="group" aria-label="Báo giá hoàn thiện gói Nâng cao">
+<p class="pr-count" aria-live="polite" hidden>Trang 1 / 7</p>
+<button type="button" class="pr-prev" aria-label="Trang trước" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<div class="pr-pages">
+<img src="assets/images/bao-gia/BaoGiaHTTCaoCap-01.webp" alt="Báo giá hoàn thiện gói Nâng cao, trang 1/7" width="2000" height="2829" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaHTTCaoCap-02.webp" alt="Báo giá hoàn thiện gói Nâng cao, trang 2/7" width="2000" height="2790" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaHTTCaoCap-03.webp" alt="Báo giá hoàn thiện gói Nâng cao, trang 3/7" width="2000" height="2692" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaHTTCaoCap-04.webp" alt="Báo giá hoàn thiện gói Nâng cao, trang 4/7" width="2000" height="2829" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaHTTCaoCap-05.webp" alt="Báo giá hoàn thiện gói Nâng cao, trang 5/7" width="2000" height="2346" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaHTTCaoCap-06.webp" alt="Báo giá hoàn thiện gói Nâng cao, trang 6/7" width="2000" height="2746" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaHTTCaoCap-07.webp" alt="Báo giá hoàn thiện gói Nâng cao, trang 7/7" width="2000" height="2578" loading="lazy">
+</div>
+<button type="button" class="pr-next" aria-label="Trang sau" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+</div>
+<div class="pr-panel" role="tabpanel" id="gia-3-4" aria-labelledby="gia-3-4-tab">
+<div class="pr-view" role="group" aria-label="Báo giá hoàn thiện gói Linh hoạt">
+<p class="pr-count" aria-live="polite" hidden>Trang 1 / 3</p>
+<button type="button" class="pr-prev" aria-label="Trang trước" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<div class="pr-pages">
+<img src="assets/images/bao-gia/BaoGiaHTLinhHoat-01.webp" alt="Báo giá hoàn thiện gói Linh hoạt, trang 1/3" width="2000" height="2649" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaHTLinhHoat-02.webp" alt="Báo giá hoàn thiện gói Linh hoạt, trang 2/3" width="2000" height="2603" loading="lazy">
+<img src="assets/images/bao-gia/BaoGiaHTLinhHoat-03.webp" alt="Báo giá hoàn thiện gói Linh hoạt, trang 3/3" width="2000" height="2595" loading="lazy">
+</div>
+<button type="button" class="pr-next" aria-label="Trang sau" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+</div>
+</div>
+    </div>
+    <div class="doc-grid pr-ask fi">
+      <div>
+        <p>Để nhận báo giá chính xác, gửi tin nhắn hoặc liên hệ trao đổi:</p>
+        <ul class="ticks">
+          <li>Khu vực xây dựng và diện tích đất</li>
+          <li>Số tầng, số phòng dự kiến</li>
+          <li>Hạng mục cần làm: thiết kế, phần thô, hoàn thiện, trọn gói hoặc cải tạo</li>
+          <li>Bản vẽ hoặc hình hiện trạng, nếu có</li>
+        </ul>
+      </div>
+      <div class="doc-body">
+        <!-- <p>Gửi vài thông tin để nhận báo giá cho công trình của bạn.</p> -->
+        <div class="btn-row">
+          <a href="https://zalo.me/0879946868" target="_blank" rel="noopener" class="btn btn-blue" data-zalo data-cta="quote-zalo">Nhắn Zalo nhận báo giá</a>
+          <a href="https://m.me/cuongphu" target="_blank" rel="noopener" class="btn btn-line" data-mess="Chào Cường Phú, tôi muốn nhận báo giá xây dựng. Khu vực: ... Diện tích đất: ... Số tầng: ..." data-cta="quote-mess">Nhắn Messenger nhận báo giá</a>
+        </div>
+        <p class="small">Cần trao đổi ngay? Gọi <a href="tel:0879946868" data-tel="phone" data-cta="quote-phone">087 994 6868</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="sect">
+  <div class="wrap">
+    <div class="sec-head fi">
+      <h2>Giải pháp xây dựng</h2>
+      <p>Chọn trọn gói hoặc từng hạng mục. Cường Phú tư vấn phạm vi công việc phù hợp với hiện trạng và ngân sách của bạn.</p>
+    </div>
+    <div class="svc-grid fi">
+      <div class="svc-card">
+        <img src="assets/images/hoat-dong/xay-nha.webp" alt="Nhà ở hai tầng mái dốc đã hoàn thiện" width="1280" height="774" loading="lazy">
+        <h3>Xây nhà trọn gói</h3>
+        <p>Một đầu mối lo từ thiết kế, xin phép xây dựng đến thi công và bàn giao nhà.</p>
+      </div>
+      <div class="svc-card">
+        <img src="assets/images/hoat-dong/thi-cong-trai-heo-5.webp" alt="Đội thợ thi công khung bê tông và sàn tại công trường" width="1616" height="1212" loading="lazy">
+        <h3>Thi công phần thô</h3>
+        <p>Móng, cột, dầm, sàn, tường theo đúng bản vẽ và chủng loại vật liệu đã thống nhất.</p>
+      </div>
+      <div class="svc-card">
+        <img src="assets/images/dich-vu/thiet-ke-kien-truc.webp" alt="Kiến trúc sư vẽ bản thiết kế trên giấy" width="900" height="600" loading="lazy">
+        <h3>Thiết kế kiến trúc</h3>
+        <p>Bản vẽ kiến trúc, kết cấu và điện nước, bố trí công năng theo nhu cầu sinh hoạt của gia đình.</p>
+      </div>
+      <div class="svc-card">
+        <img src="assets/images/dich-vu/thi-cong-hoan-thien.webp" alt="Phòng khách đã hoàn thiện nội thất" width="900" height="600" loading="lazy">
+        <h3>Thi công hoàn thiện</h3>
+        <p>Ốp lát, sơn nước, lắp cửa, cầu thang, thiết bị điện nước và nội thất.</p>
+      </div>
+      <div class="svc-card">
+        <img src="assets/images/dich-vu/sua-chua-cai-tao.webp" alt="Lăn sơn mới cho bức tường" width="900" height="600" loading="lazy">
+        <h3>Sửa chữa và cải tạo</h3>
+        <p>Chống thấm, thay mái, nâng tầng, mở rộng không gian và làm mới nhà cũ.</p>
+      </div>
+      <div class="svc-card">
+        <img src="assets/images/dich-vu/tu-van-xay-dung.webp" alt="Trao đổi và ghi chú phương án tại bàn làm việc" width="900" height="600" loading="lazy">
+        <h3>Tư vấn xây dựng</h3>
+        <p>Giải đáp về quy trình, vật liệu, thủ tục và cách kiểm soát chi phí trước khi khởi công.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS: đang ẩn. Muốn hiện lại thì xoá thuộc tính "hidden" và thêm link #process vào footer. -->
+<section id="process" class="sect bg-blue" hidden>
+  <div class="wrap">
+    <div class="sec-head fi">
+      <h2>Quy trình làm việc</h2>
+      <p>Bảy bước từ lần trao đổi đầu tiên đến khi bạn nhận chìa khoá.</p>
+    </div>
+    <ol class="proc-steps fi">
+      <li class="proc-step"><span class="pnum">1</span><h3>Tiếp nhận nhu cầu</h3><p>Ghi nhận mong muốn về không gian, thời gian và ngân sách.</p></li>
+      <li class="proc-step"><span class="pnum">2</span><h3>Khảo sát hiện trạng</h3><p>Đo đạc, kiểm tra mặt bằng và điều kiện thi công.</p></li>
+      <li class="proc-step"><span class="pnum">3</span><h3>Tư vấn, thiết kế</h3><p>Lên phương án và duyệt bản vẽ cùng gia chủ.</p></li>
+      <li class="proc-step"><span class="pnum">4</span><h3>Dự toán, báo giá</h3><p>Lập bảng giá chi tiết theo từng hạng mục.</p></li>
+      <li class="proc-step"><span class="pnum">5</span><h3>Ký kết hợp đồng</h3><p>Thống nhất phạm vi, tiến độ và thanh toán.</p></li>
+      <li class="proc-step"><span class="pnum">6</span><h3>Triển khai thi công</h3><p>Làm theo bản vẽ, cập nhật tiến độ thường xuyên.</p></li>
+      <li class="proc-step"><span class="pnum">7</span><h3>Nghiệm thu, bàn giao</h3><p>Kiểm tra cùng gia chủ và bàn giao hồ sơ.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ABOUT: đang ẩn. Muốn hiện lại thì xoá thuộc tính "hidden" và thêm link #about vào hai menu và footer. -->
+<section id="about" class="sect" hidden>
+  <div class="wrap">
+    <div class="sec-head fi">
+      <h2>Về chúng tôi</h2>
+      <p>Công ty TNHH MTV Xây Dựng Cường Phú nhận thi công nhà ở và công trình công nghiệp, làm việc tại TP.HCM và các tỉnh miền Nam.</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-text fi">
+        <p>Chúng tôi nhận trọn công việc từ thiết kế, thi công phần thô đến hoàn thiện, hoặc từng phần theo nhu cầu của gia chủ. Mỗi công trình đều bắt đầu bằng khảo sát thực tế và bảng dự toán chi tiết theo hạng mục.</p>
+        <p>Trong quá trình thi công, kỹ thuật viên theo sát công trường và gửi hình ảnh tiến độ để gia chủ nắm được công việc, kể cả khi không thể đến tận nơi.</p>
+      </div>
+      <div class="about-imgs fi">
+        <img src="assets/images/hoat-dong/thi-cong-trai-heo-5.webp" alt="Đội thi công làm việc tại công trường" width="1616" height="1212" loading="lazy">
+        <img src="assets/images/hoat-dong/thi-cong-trai-heo-2.webp" alt="Cốp pha cột và dầm đã lắp dựng" width="1429" height="1072" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS: đang ẩn. Điền phản hồi thật của khách hàng rồi xoá thuộc tính "hidden". -->
+<section id="testimonials" class="sect" hidden>
+  <div class="wrap">
+    <div class="sec-head"><h2>Khách hàng nói gì về chúng tôi?</h2></div>
+    <div class="t-grid">
+      <div class="t-card"><p>[Nội dung phản hồi]</p><span class="t-name">[Tên khách hàng]</span><span class="t-proj">[Công trình, năm]</span></div>
+      <div class="t-card"><p>[Nội dung phản hồi]</p><span class="t-name">[Tên khách hàng]</span><span class="t-proj">[Công trình, năm]</span></div>
+      <div class="t-card"><p>[Nội dung phản hồi]</p><span class="t-name">[Tên khách hàng]</span><span class="t-proj">[Công trình, năm]</span></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <div>
+        <a href="#hero" class="logo" aria-label="Cường Phú, về đầu trang">
+          <img src="assets/images/logo.png" alt="" width="56" height="60" loading="lazy">
+          <span><span class="logo-name">Cường Phú</span><span class="logo-sub">Công ty xây dựng</span></span>
+        </a>
+        <p class="fb-desc">Xây nhà trọn gói, thi công phần thô, thiết kế, hoàn thiện và cải tạo công trình tại TP.HCM và các tỉnh miền Nam.</p>
+        <div class="fb-socials">
+          <a href="#" rel="noopener" class="fb-soc" data-social="facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.6 22v-8.2h2.8l.5-3.4h-3.3V8.2c0-1 .4-1.8 1.9-1.8H17V3.3C16.6 3.2 15.7 3 14.7 3c-2.7 0-4.5 1.6-4.5 4.7v2.7h-3v3.4h3V22z"/></svg></a>
+          <a href="#" rel="noopener" class="fb-soc" data-social="youtube" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm6 3.500v7l6-3.500z"/></svg></a>
+          <a href="#" rel="noopener" class="fb-soc" data-social="tiktok" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 2h-3.4v13.4a2.7 2.7 0 1 1-2.7-2.7c.3 0 .5 0 .8.1V9.300a6.200 6.200 0 1 0 5.300 6.100V8.600A7.600 7.600 0 0 0 20.500 10V6.600A4.500 4.500 0 0 1 16 2z"/></svg></a>
+        </div>
+      </div>
+      <div class="fc"><h3>Dịch vụ</h3><a href="#services">Xây nhà trọn gói</a><a href="#services">Thi công phần thô</a><a href="#services">Thiết kế kiến trúc</a><a href="#services">Thi công hoàn thiện</a><a href="#services">Sửa chữa và cải tạo</a></div>
+      <div class="fc"><h3>Công ty</h3><a href="#projects">Công trình</a><a href="#pricing">Báo giá</a></div>
+      <div class="fc" id="contact"><h3>Liên hệ</h3><a href="tel:0879946868" data-tel="phone">087 994 6868</a><a href="tel:0937288636" data-tel="phone2">0937 288 636</a><a href="tel:0909216763" data-tel="phone3">0909 216 763</a><a href="tel:0703017645" data-tel="phone4">0703 017 645</a><a href="mailto:cuongphunew@gmail.com" data-email>cuongphunew@gmail.com</a><p data-address>42/38 Ung Văn Khiêm, Phường 25, Quận Bình Thạnh, Thành phố Hồ Chí Minh</p></div>
+    </div>
+    <div class="fb-row">© <span id="yr">2026</span> Công ty TNHH MTV Xây Dựng Cường Phú</div>
+  </div>
+</footer>
+
+<!-- FLOATING -->
+<div class="floats">
+  <a href="https://zalo.me/0879946868" target="_blank" rel="noopener" class="fl fl-z" data-zalo data-cta="fl-zalo" aria-label="Nhắn Zalo">Zalo</a>
+  <a href="https://m.me/cuongphu" target="_blank" rel="noopener" class="fl fl-m" data-mess="Chào Cường Phú, tôi cần tư vấn xây dựng." data-cta="fl-mess" aria-label="Nhắn Messenger"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M12 2C6.3 2 2 6.100 2 11.500c0 2.900 1.200 5.300 3.200 7V22l3.200-1.700c1.100.3 2.300.5 3.600.5 5.700 0 10-4.100 10-9.300S17.700 2 12 2zm1 12.600l-2.600-2.700-5 2.700 5.500-5.800 2.600 2.700 4.900-2.700z"/></svg></a>
+  <a href="tel:0879946868" class="fl fl-p" data-tel="phone" data-icon data-cta="fl-phone" aria-label="Gọi hotline"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.800a15 15 0 0 0 6.600 6.600l2.200-2.200c.3-.3.7-.4 1-.2 1.200.4 2.400.6 3.600.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.500c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.3 0 .7-.2 1z"/></svg></a>
+</div>
+
+<button class="btt" id="btt" aria-label="Lên đầu trang"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg></button>
+
+<div class="mob-bar" role="navigation" aria-label="Liên hệ nhanh">
+  <a href="tel:0879946868" class="mb" data-tel="phone" data-icon data-cta="mb-phone">Gọi ngay</a>
+  <a href="https://zalo.me/0879946868" target="_blank" rel="noopener" class="mb" data-zalo data-cta="mb-zalo">Zalo</a>
+  <a href="https://m.me/cuongphu" target="_blank" rel="noopener" class="mb" data-mess="Chào Cường Phú, tôi cần tư vấn xây dựng." data-cta="mb-mess">Messenger</a>
+</div>
+
+<!-- LIGHTBOX -->
+<dialog id="lightbox" aria-label="Xem hình lớn">
+  <img alt="">
+  <p></p>
+  <button id="lbClose" aria-label="Đóng hình"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <button id="lbPrev" class="lb-nav" aria-label="Hình trước"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button id="lbNext" class="lb-nav" aria-label="Hình sau"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+</dialog>
+
+<script>
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+
+/* ── Thông tin liên hệ ──
+   HTML đã có sẵn nội dung của info.json. Khi chạy trên web server, trang đọc lại
+   info.json nên chỉ cần sửa file đó để cập nhật số điện thoại, địa chỉ, mạng xã hội. */
+function setMessenger(page) {
+  $$('[data-mess]').forEach(a => a.href = 'https://m.me/' + page + '?text=' + encodeURIComponent(a.dataset.mess));
+}
+function applyInfo(info) {
+  const digits = s => s.replace(/\D/g, '');
+  $$('[data-tel]').forEach(a => {
+    const p = info[a.dataset.tel];
+    if (!p) return;
+    a.href = 'tel:' + digits(p);
+    if (!('icon' in a.dataset)) a.textContent = (a.dataset.label || '') + p;
+  });
+  if (info.phone) $$('[data-zalo]').forEach(a => a.href = 'https://zalo.me/' + digits(info.phone));
+  if (info.address) $$('[data-address]').forEach(e => e.textContent = info.address);
+  if (info.email) $$('[data-email]').forEach(a => { a.href = 'mailto:' + info.email; a.textContent = info.email; });
+  const social = info.social || {};
+  const isUrl = u => /^https?:/.test(u || ''); // "#" nghĩa là chưa có trang
+  $$('[data-social]').forEach(a => {
+    const u = social[a.dataset.social];
+    if (!u) return;
+    a.href = u;
+    a.target = isUrl(u) ? '_blank' : '';
+  });
+  if (isUrl(social.facebook)) setMessenger(new URL(social.facebook).pathname.replace(/\//g, ''));
+}
+setMessenger('cuongphu');
+if (location.protocol.startsWith('http')) {
+  fetch('info.json').then(r => r.ok ? r.json() : null).then(i => i && applyInfo(i)).catch(() => {});
+}
+
+$('#yr').textContent = new Date().getFullYear();
+
+/* ── Menu di động ── */
+const navBtn = $('#navBtn'), mobNav = $('#mobNav');
+function toggleMenu(open) {
+  mobNav.classList.toggle('open', open);
+  navBtn.setAttribute('aria-expanded', open);
+  navBtn.setAttribute('aria-label', open ? 'Đóng menu' : 'Mở menu');
+}
+navBtn.addEventListener('click', () => toggleMenu(!mobNav.classList.contains('open')));
+$$('a', mobNav).forEach(a => a.addEventListener('click', () => toggleMenu(false)));
+
+/* ── Mục đang xem + nút lên đầu trang ── */
+const navAs = $$('.nav-links a');
+const navSects = navAs.map(a => $(a.getAttribute('href')));
+const btt = $('#btt');
+function onScroll() {
+  let active = 0;
+  navSects.forEach((s, i) => { if (s.getBoundingClientRect().top <= 140) active = i; });
+  // "Liên hệ" nằm ở footer nên chỉ sáng khi đã cuộn tới cuối trang
+  if (scrollY > 0 && innerHeight + scrollY >= document.documentElement.scrollHeight - 2) active = navSects.length - 1;
+  navAs.forEach((a, i) => a.classList.toggle('active', i === active));
+  btt.classList.toggle('show', scrollY > 500);
+}
+addEventListener('scroll', onScroll, {passive: true});
+onScroll();
+btt.addEventListener('click', () => scrollTo({top: 0}));
+
+/* ── Carousel đầu trang ── */
+const hero = $('#hero'), slides = $$('.slide', hero), dotBox = $('#hDots'), pauseBtn = $('#hPause');
+let cur = 0, timer = null, held = false;
+let paused = matchMedia('(prefers-reduced-motion: reduce)').matches;
+slides.forEach((_, i) => {
+  const b = document.createElement('button');
+  b.className = 'dot';
+  b.setAttribute('aria-label', 'Hình ' + (i + 1));
+  b.addEventListener('click', () => show(i));
+  dotBox.append(b);
+});
+function schedule() {
+  clearTimeout(timer);
+  if (!paused && !held && !document.hidden) timer = setTimeout(() => show(cur + 1), 5500);
+}
+function show(i) {
+  cur = (i + slides.length) % slides.length;
+  slides.forEach((s, k) => s.classList.toggle('on', k === cur));
+  $$('.dot', dotBox).forEach((d, k) => d.setAttribute('aria-current', k === cur));
+  schedule();
+}
+function setPaused(p) {
+  paused = p;
+  pauseBtn.classList.toggle('paused', p);
+  pauseBtn.setAttribute('aria-label', p ? 'Tiếp tục chuyển hình' : 'Tạm dừng chuyển hình');
+  schedule();
+}
+$('#hPrev').addEventListener('click', () => show(cur - 1));
+$('#hNext').addEventListener('click', () => show(cur + 1));
+pauseBtn.addEventListener('click', () => setPaused(!paused));
+document.addEventListener('visibilitychange', schedule);
+// vuốt trái/phải trên điện thoại
+let touchX = 0;
+hero.addEventListener('touchstart', e => touchX = e.touches[0].clientX, {passive: true});
+hero.addEventListener('touchend', e => {
+  const dx = e.changedTouches[0].clientX - touchX;
+  if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1));
+}, {passive: true});
+show(0);
+setPaused(paused);
+
+/* ── Lọc công trình ── */
+$$('.pf').forEach(btn => btn.addEventListener('click', () => {
+  $$('.pf').forEach(b => {
+    b.classList.toggle('on', b === btn);
+    b.setAttribute('aria-pressed', b === btn);
+  });
+  const f = btn.dataset.f;
+  $$('.proj-card').forEach(c => c.hidden = f !== 'all' && c.dataset.c !== f);
+}));
+
+/* ── Tab báo giá: bấm chuột, chạm hoặc dùng phím mũi tên ── */
+$$('[role=tablist]').forEach(list => {
+  const tabs = $$('[role=tab]', list);
+  const select = tab => tabs.forEach(t => {
+    const on = t === tab;
+    t.setAttribute('aria-selected', on);
+    t.tabIndex = on ? 0 : -1;
+    document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+  });
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => select(t));
+    t.addEventListener('keydown', e => {
+      const to = {ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1}[e.key];
+      if (to === undefined) return;
+      e.preventDefault();
+      const next = tabs[(to + tabs.length) % tabs.length];
+      select(next);
+      next.focus();
+    });
+  });
+  select(tabs[0]);
+});
+
+/* ── Trang báo giá: nút trái/phải hoặc vuốt để chuyển trang ── */
+$$('.pr-view').forEach(view => {
+  const pages = $$('img', view), count = $('.pr-count', view);
+  let at = 0;
+  // tỉ lệ hình, để giữ sẵn chỗ trước khi hình tải xong
+  pages.forEach(p => p.style.setProperty('--r', p.getAttribute('width') / p.getAttribute('height')));
+  function go(i) {
+    at = (i + pages.length) % pages.length;
+    pages.forEach((p, k) => p.hidden = k !== at);
+    count.textContent = `Trang ${at + 1} / ${pages.length} · Bấm vào hình để xem lớn`;
+  }
+  function turn(step) {
+    go(at + step);
+    pages[(at + step + pages.length) % pages.length].loading = 'eager'; // tải trước trang kế tiếp
+    if (view.getBoundingClientRect().top < $('#nav').offsetHeight) view.scrollIntoView(); // trang mới đọc từ đầu
+  }
+  $$('[hidden]', view).forEach(e => e.hidden = false);
+  $('.pr-prev', view).addEventListener('click', () => turn(-1));
+  $('.pr-next', view).addEventListener('click', () => turn(1));
+  let x = 0, y = 0;
+  view.addEventListener('touchstart', e => { x = e.touches[0].clientX; y = e.touches[0].clientY; }, {passive: true});
+  view.addEventListener('touchend', e => {
+    const dx = e.changedTouches[0].clientX - x, dy = e.changedTouches[0].clientY - y;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) turn(dx < 0 ? 1 : -1);
+  }, {passive: true});
+  view.go = go; // lightbox dùng để giữ đúng trang khi đóng
+  go(0);
+});
+
+/* ── Lightbox: mọi hình trong <main> đều mở được bằng chuột, chạm hoặc phím Enter ── */
+const lb = $('#lightbox'), lbImg = $('img', lb), lbCap = $('p', lb);
+let lbSet = [], lbAt = 0; // các hình cùng nhóm: cùng gói báo giá hoặc cùng mục (bỏ qua hình đang bị lọc)
+function showImage(i) {
+  lbAt = (i + lbSet.length) % lbSet.length;
+  const img = lbSet[lbAt], view = img.closest('.pr-view');
+  lbImg.src = img.currentSrc || img.src;
+  lbImg.alt = lbCap.textContent = img.alt;
+  if (view) view.go(lbAt);
+  lb.scrollTo(0, 0);
+  new Image().src = lbSet[(lbAt + 1) % lbSet.length].src; // tải trước hình kế tiếp
+}
+function openImage(img) {
+  const view = img.closest('.pr-view');
+  lbSet = view ? $$('img', view) : $$('img', img.closest('section')).filter(x => !x.closest('[hidden]'));
+  $$('.lb-nav', lb).forEach(b => b.hidden = lbSet.length < 2);
+  lb.classList.toggle('doc', !!view); // trang báo giá: hiện lớn, cuộn để đọc
+  held = true;
+  schedule();
+  document.body.style.overflow = 'hidden';
+  lb.showModal();
+  showImage(lbSet.indexOf(img));
+}
+$$('main img').forEach(img => {
+  img.tabIndex = 0;
+  img.setAttribute('role', 'button');
+  img.setAttribute('aria-haspopup', 'dialog');
+  img.addEventListener('click', () => openImage(img));
+  img.addEventListener('keydown', e => {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openImage(img); }
+  });
+});
+$('#lbPrev').addEventListener('click', () => showImage(lbAt - 1));
+$('#lbNext').addEventListener('click', () => showImage(lbAt + 1));
+lb.addEventListener('keydown', e => {
+  const step = {ArrowLeft: -1, ArrowRight: 1}[e.key];
+  if (step && lbSet.length > 1) { e.preventDefault(); showImage(lbAt + step); }
+});
+// vuốt để chuyển hình; trang báo giá thì không, vì vuốt ngang dùng để xem phần bị khuất
+let lbX = 0, lbY = 0;
+lb.addEventListener('touchstart', e => { lbX = e.touches[0].clientX; lbY = e.touches[0].clientY; }, {passive: true});
+lb.addEventListener('touchend', e => {
+  if (lb.classList.contains('doc') || lbSet.length < 2) return;
+  const dx = e.changedTouches[0].clientX - lbX, dy = e.changedTouches[0].clientY - lbY;
+  if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) showImage(lbAt + (dx < 0 ? 1 : -1));
+}, {passive: true});
+lb.addEventListener('click', e => { if (e.target !== lbImg && !e.target.closest('.lb-nav')) lb.close(); });
+lb.addEventListener('close', () => {
+  document.body.style.overflow = '';
+  held = false;
+  schedule();
+});
+
+/* ── Hiện dần khi cuộn ── */
+const io = 'IntersectionObserver' in window
+  ? new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }), {threshold: .05})
+  : null;
+$$('.fi').forEach(el => io ? io.observe(el) : el.classList.add('in'));
+</script>
+</body>
+</html>
