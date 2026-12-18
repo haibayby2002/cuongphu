@@ -21,3 +21,6 @@ __pycache__/
 
 # Exception: the logo used by index.html
 !/assets/images/logo.png
+
+# Company profile PDF: too large, hosted on Google Drive
+*.pdf
