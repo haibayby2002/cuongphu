@@ -91,16 +91,21 @@ p{color:var(--muted)}
 /* ================================================================
    HERO – carousel
 ================================================================ */
-#hero{position:relative;margin-top:calc(var(--nav-h) + env(safe-area-inset-top,0px));height:clamp(540px,calc(100vh - var(--nav-h)),800px);display:flex;align-items:center;overflow:hidden;background:var(--blue-dark)}
-.slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .9s ease,visibility 0s .9s}
-.slide.on{opacity:1;visibility:visible;transition:opacity .9s ease,visibility 0s}
+#hero{position:relative;margin-top:calc(var(--nav-h) + env(safe-area-inset-top,0px));height:clamp(540px,calc(100vh - var(--nav-h)),920px);display:flex;align-items:flex-end;overflow:hidden;background:var(--blue-dark)}
+.slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .63s ease,visibility 0s .63s}
+.slide.on{opacity:1;visibility:visible;transition:opacity .63s ease,visibility 0s}
 .slide img{width:100%;height:100%;object-fit:cover}
 /* Lớp gradient mờ giúp chữ nổi trên hình; pointer-events:none để vẫn bấm được vào hình */
-.hero-shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(10,36,66,.88) 0%,rgba(10,36,66,.7) 38%,rgba(10,36,66,.18) 72%,rgba(10,36,66,.05) 100%)}
-.hero-wrap{position:relative;z-index:2;width:100%;pointer-events:none;padding-bottom:40px}
-.hero-content{max-width:640px}
-.hero-content h1{color:#fff}
-.hero-content p{color:#E6EFF8;font-size:1.1rem;margin:20px 0 32px;max-width:52ch}
+.slide::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(0deg,rgba(10,36,66,.75) 0,rgba(10,36,66,.35) 45%,rgba(10,36,66,0) 80%),linear-gradient(90deg,rgba(10,36,66,.6) 0,rgba(10,36,66,0) 65%)}
+.hero-wrap{position:absolute;z-index:2;left:0;right:0;bottom:0;pointer-events:none;padding-bottom:80px}
+.hero-content{max-width:600px;color:#fff;text-shadow:0 1px 10px rgba(10,36,66,.55)}
+.hero-content h1,.hero-content h2{font-size:clamp(1.45rem,2.9vw,2.3rem);line-height:1.22;letter-spacing:-0.02em;color:#fff}
+.hero-content p{margin:12px 0 20px;font-size:0.98rem;line-height:1.6;color:#fff}
+.hero-content .hero-tag{margin:0 0 8px;font-size:0.82rem;font-weight:700;letter-spacing:.12em}
+.hero-content .btn{text-shadow:none}
+.hero-content .btn{min-height:44px;padding:9px 18px;font-size:0.9rem}
+.hero-content .btn-clear{background:rgba(10,36,66,.5)}
+.hero-content .btn-clear:hover{background:rgba(10,36,66,.75)}
 .hero-content a{pointer-events:auto}
 .hero-ctl{position:absolute;z-index:3;left:0;right:0;bottom:20px;pointer-events:none}
 .hero-ctl .wrap{display:flex;align-items:center;gap:4px}
@@ -263,7 +268,7 @@ main img{cursor:zoom-in}
 #lightbox img{max-width:100%;max-height:calc(100vh - 120px);object-fit:contain;border-radius:var(--r);background:#fff}
 #lightbox p{color:#fff;text-align:center;font-size:0.95rem}
 #lightbox.doc[open]{display:block;overflow:auto}
-#lightbox.doc img{width:max(100%,900px);max-width:none;max-height:none;margin:0 auto}
+#lightbox.doc img{width:100%;max-width:100%;height:auto;max-height:none;margin:0 auto}
 @media(min-width:1200px){#lightbox.doc img{width:1100px}}
 #lightbox.doc p{margin-top:12px}
 #lbClose,.lb-nav{position:fixed;width:48px;height:48px;border-radius:50%;background:#fff;color:var(--blue-dark);display:flex;align-items:center;justify-content:center}
@@ -277,9 +282,12 @@ main img{cursor:zoom-in}
 /* ================================================================
    RESPONSIVE
 ================================================================ */
-@media(max-width:1100px){
+/* sáu mục menu + nút Zalo cần khoảng 1180px */
+@media(max-width:1180px){
   .nav-links,.nav-cta{display:none}
   .nav-toggle{display:flex}
+}
+@media(max-width:1100px){
   .proc-steps{grid-template-columns:repeat(4,1fr);row-gap:34px}
   .about-grid,.doc-grid{gap:40px}
   .ft{grid-template-columns:1fr 1fr}
@@ -291,7 +299,6 @@ main img{cursor:zoom-in}
   .t-grid{grid-template-columns:1fr}
   .pr-view{--pr-h:max(360px,calc(100svh - var(--nav-h) - 130px))} /* trừ thêm thanh liên hệ dưới cùng */
   #stats .wrap{grid-template-columns:1fr 1fr}
-  .hero-shade{background:linear-gradient(90deg,rgba(10,36,66,.84),rgba(10,36,66,.5))}
   .mob-bar{display:grid}
   footer{padding-bottom:calc(58px + env(safe-area-inset-bottom,0px))}
   .floats{display:none} /* thanh liên hệ dưới cùng đã có đủ ba nút */
@@ -314,7 +321,97 @@ main img{cursor:zoom-in}
   .pr-sub{display:grid;grid-template-columns:1fr 1fr}
   .js .pr-sub{display:grid}
   .pr-sub button{padding:9px 12px}
+  #lightbox.doc{padding:72px 8px 80px} /* chừa chỗ cho nút đóng ở trên, nút chuyển trang ở dưới */
+  #lightbox.doc .lb-nav{top:auto;bottom:16px}
   .btn-row .btn,.proj-cta .btn{width:100%}
+  .logo{flex-shrink:1;min-width:0}
+  .logo img{flex-shrink:0}
+  .logo-sub{font-size:0.72rem}
+  .nav-toggle{flex-shrink:0}
+  .hero-content p{font-size:0.92rem;line-height:1.5;margin:10px 0 16px}
+  .hero-ctl .wrap{gap:0}
+  .hero-ctl button{width:40px}
+  .hero-ctl .dot{width:24px}
+  .dot::before{width:16px}
+  .hero-content .btn-row{gap:10px}
+  .hero-content .btn{width:auto;flex:1 1 auto;padding:9px 12px}
   .ft{grid-template-columns:1fr;gap:28px}
   .fl{width:46px;height:46px;font-size:0.74rem}
 }
+
+/* ================================================================
+   BÀI VIẾT CHI TIẾT BÁO GIÁ – các trang trong thư mục bao-gia/
+================================================================ */
+.pr-more{display:inline-block;padding:8px 4px;color:var(--blue);text-decoration:underline;text-underline-offset:4px}
+.pr-more:hover{color:var(--blue-dark)}
+.post{max-width:calc(820px + 2*var(--gut));margin:0 auto;padding:calc(var(--nav-h) + 40px) var(--gut) 72px}
+.post-back{display:inline-block;padding:8px 0;color:var(--blue);font-weight:600;font-size:0.94rem}
+.post h1{font-size:clamp(1.7rem,4vw,2.6rem);color:var(--blue-dark);margin:10px 0 16px}
+.post h2{font-size:clamp(1.3rem,2.4vw,1.6rem);margin:44px 0 14px}
+.post p{color:var(--ink)}
+.post p+p{margin-top:14px}
+.post>p a{color:var(--blue);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.post-price strong{color:var(--blue);font-size:1.2rem;white-space:nowrap}
+.post figure{margin:26px 0 30px}
+.post figure img{width:100%;height:auto;max-height:440px;object-fit:cover;border-radius:var(--r);cursor:default}
+.post figcaption{margin-top:8px;font-size:0.88rem;color:var(--muted)}
+.post .ticks{margin:8px 0 16px}
+.steps{list-style:decimal;padding-left:24px;margin-top:12px}
+.steps li{padding:8px 0 8px 6px}
+.post .note{font-size:0.93rem;color:var(--muted)}
+.spec{margin:18px 0 22px}
+.spec table{width:100%;border-collapse:collapse;font-size:0.94rem;line-height:1.5}
+.spec caption{text-align:left;font-weight:600;color:var(--muted);padding-bottom:10px}
+.spec th,.spec td{text-align:left;vertical-align:top;padding:11px 12px;border-bottom:1px solid var(--rule)}
+.spec thead th{background:var(--pale-2);color:var(--blue-dark);font-weight:700}
+.spec tbody th{font-weight:600;width:27%}
+.spec td{font-variant-numeric:tabular-nums}
+.post-cta{margin-top:48px;padding:28px;background:var(--pale);border-radius:var(--r)}
+.post-cta h2,.post-more h2{margin-top:0}
+.post-cta .btn-row{margin-top:20px}
+.post-more{margin-top:48px}
+.post-more>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.post-more a{display:block;padding:14px 16px;border:1px solid var(--rule);border-radius:var(--r);font-size:0.92rem;color:var(--muted)}
+.post-more a:hover{border-color:var(--blue)}
+.post-more a strong,.post-more a span{display:block}
+.post-more a strong{color:var(--blue-dark);font-size:1.05rem}
+@media(max-width:620px){
+  /* bảng xếp dọc để không phải cuộn ngang */
+  .spec thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .spec table,.spec tbody,.spec tr,.spec caption,.spec tbody th,.spec td{display:block;width:100%}
+  .spec tr{padding:12px 0;border-bottom:1px solid var(--rule)}
+  .spec tbody th,.spec td{border:0;padding:2px 0}
+  .spec tbody th{color:var(--blue-dark)}
+  .spec td::before{content:attr(data-l) ": ";color:var(--muted)}
+}
+
+/* Thẻ công trình, dịch vụ: bấm chỗ nào trên thẻ cũng mở bài viết */
+.proj-card,.svc-card,.info-card{position:relative}
+.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.info-card{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--rule);border-radius:var(--r);padding:0 22px 22px;transition:border-color .2s}
+.info-card:hover{border-color:var(--blue)}
+.info-card img{width:calc(100% + 44px);max-width:none;height:auto;aspect-ratio:16/9;object-fit:cover;margin:0 -22px 18px;border-radius:calc(var(--r) - 1px) calc(var(--r) - 1px) 0 0}
+.info-card h3{color:var(--blue-dark)}
+.info-card p{font-size:0.95rem;margin-top:8px}
+.info-card .card-more{margin-top:auto;padding-top:14px}
+@media(max-width:900px){.info-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.info-grid{grid-template-columns:1fr}}
+.card-link::after{content:"";position:absolute;inset:0;z-index:1;border-radius:var(--r)}
+.card-link:focus-visible{outline:none}
+.card-link:focus-visible::after{outline:3px solid var(--orange);outline-offset:3px}
+.card-more{display:inline-block;margin-top:12px;color:var(--blue);font-weight:600;font-size:0.93rem;text-decoration:underline;text-underline-offset:4px}
+.svc-card .card-more{margin-top:auto;padding-top:14px}
+.proj-card:hover .card-more,.svc-card:hover .card-more{color:var(--blue-dark)}
+
+/* Hình trong bài viết thong-tin/ */
+.post-gal{display:grid;grid-template-columns:1fr 1fr;gap:18px 14px;margin:22px 0 8px}
+.post .post-gal figure{margin:0}
+.post .post-gal img{aspect-ratio:4/3;max-height:none}
+.post .post-gal figure:last-child:nth-child(odd){grid-column:1/-1}
+.post .post-gal figure:last-child:nth-child(odd) img{aspect-ratio:16/9}
+.post figure img[role=button]{cursor:zoom-in}
+.ticks a{color:var(--blue);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.post-gal.tall{grid-template-columns:repeat(auto-fit,minmax(90px,1fr))}
+.post .post-gal.tall figure:last-child:nth-child(odd){grid-column:auto}
+.post .post-gal.tall figure img,.post .post-gal.tall figure:last-child:nth-child(odd) img{aspect-ratio:4/5}
+@media(max-width:620px){.post-gal{gap:14px 10px}.post-gal figcaption{font-size:0.82rem;line-height:1.4}}
