@@ -228,7 +228,7 @@ p{color:var(--muted)}
    FOOTER
 ================================================================ */
 footer{border-top:1px solid var(--rule)}
-.ft{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.3fr;gap:44px;padding:56px 0 44px}
+.ft{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.3fr 1fr;gap:36px;padding:56px 0 44px}
 .fb-desc{font-size:0.93rem;margin:16px 0 18px;max-width:38ch}
 .fb-socials{display:flex;gap:8px}
 .fb-soc{width:44px;height:44px;border-radius:var(--r);background:var(--pale-2);color:var(--blue);display:flex;align-items:center;justify-content:center;transition:.2s}
@@ -357,6 +357,9 @@ main img{cursor:zoom-in}
 .post-price strong{color:var(--blue);font-size:1.2rem;white-space:nowrap}
 .post figure{margin:26px 0 30px}
 .post figure img{width:100%;height:auto;max-height:440px;object-fit:cover;border-radius:var(--r);cursor:default}
+/* hình đứng, nhỏ: hiện trọn hình theo cỡ thật, không cắt */
+.post .fig-full{width:fit-content;max-width:100%;margin-inline:auto}
+.post .fig-full img{width:auto;max-height:none}
 .post figcaption{margin-top:8px;font-size:0.88rem;color:var(--muted)}
 .post .ticks{margin:8px 0 16px}
 .steps{list-style:decimal;padding-left:24px;margin-top:12px}
@@ -418,3 +421,13 @@ main img{cursor:zoom-in}
 .post .post-gal.tall figure:last-child:nth-child(odd){grid-column:auto}
 .post .post-gal.tall figure img,.post .post-gal.tall figure:last-child:nth-child(odd) img{aspect-ratio:4/5}
 @media(max-width:620px){.post-gal{gap:14px 10px}.post-gal figcaption{font-size:0.82rem;line-height:1.4}}
+
+/* Nhãn "Đang thi công" trên thẻ và bài công trình */
+.status{display:inline-block;padding:4px 12px;border-radius:var(--r);font-size:0.82rem;font-weight:700;line-height:1.5}
+.proj-media .status{position:absolute;top:0;left:0;border-radius:0 0 var(--r) 0}
+.status-now,.post .status-now{background:var(--orange);color:var(--ink)}
+.post-head .status{display:block;width:fit-content;margin-top:8px}
+.post-gal+p{margin-top:22px}
+
+/* Mục Thống kê ở chân trang, visits.js điền số */
+#visits b{color:var(--ink);font-variant-numeric:tabular-nums}

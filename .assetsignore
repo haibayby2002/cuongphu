@@ -1,0 +1,14 @@
+# Không đưa các file này lên web
+.git
+.gitignore
+.assetsignore
+.wrangler
+node_modules
+package.json
+package-lock.json
+wrangler.jsonc
+worker.js
+raw-info.txt
+info.json
+*.py
+*.pdf

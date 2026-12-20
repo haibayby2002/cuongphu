@@ -24,3 +24,7 @@ __pycache__/
 
 # Company profile PDF: too large, hosted on Google Drive
 *.pdf
+
+# Wrangler (Cloudflare)
+/.wrangler/
+/node_modules/
