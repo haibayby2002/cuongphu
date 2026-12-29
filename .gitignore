@@ -29,3 +29,6 @@ __pycache__/
 # Wrangler (Cloudflare)
 /.wrangler/
 /node_modules/
+
+# Kho ảnh gốc: có ảnh chụp giao dịch, không đưa lên GitHub
+/assets/images/archive/
