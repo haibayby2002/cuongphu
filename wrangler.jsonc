@@ -8,6 +8,8 @@
     "binding": "ASSETS",
     "run_worker_first": ["/api/*"]
   },
+  // gửi khách mới qua email; nơi nhận nằm trong secret LEAD_TO
+  "send_email": [{ "name": "EMAIL", "allowed_sender_addresses": ["website@cuongphu.com"] }],
   "durable_objects": {
     "bindings": [{ "name": "COUNTER", "class_name": "VisitCounter" }]
   },
