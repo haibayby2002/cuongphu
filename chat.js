@@ -153,7 +153,7 @@
     };
     c.append(
       channel('Zalo', 'cc-zalo', pageLink('a[data-zalo]', 'https://zalo.me/0937288636')),
-      channel('Messenger', 'cc-mess', pageLink('a[href*="//m.me/"]', 'https://m.me/tinh.luu.39861')), // Messenger không điền sẵn chữ cho trang cá nhân, nên khách dán nội dung đã sao chép
+      channel('Messenger', 'cc-mess', pageLink('a[href*="//m.me/"]', 'https://m.me/tinh.tho.ho.09')), // Messenger không điền sẵn chữ cho trang cá nhân, nên khách dán nội dung đã sao chép
       status);
     return c;
   }
